@@ -6,7 +6,7 @@ The contributing process is as follows.
     ```
 2. Install dependencies using either `npm install` or `yarn install`
 2. Make changes to source code
-3. Run unit tests and add any necessary unit test.
+3. Run unit tests and add any necessary unit test. All tests should pass, pull request will not be accepted if they do not.
     ```
     npm test
     ```
